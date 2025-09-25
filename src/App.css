@@ -1,38 +1,53 @@
-.App {
-  text-align: center;
+.app-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* --- काउंट डिस्प्ले स्टाइल्स --- */
+.count-display {
+  color: white; /* टेक्स्ट का रंग सफ़ेद */
+  padding: 15px 20px;
+  margin-bottom: 20px; /* नीचे से थोड़ी जगह */
+  font-size: 1.2em; /* फ़ॉन्ट का आकार */
+  font-weight: bold;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* खुश काउंटर के लिए नारंगी/भूरा रंग */
+.happy-display {
+  background-color: #a73c2a; /* नारंगी/भूरा रंग */
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* दुखी काउंटर के लिए नीला रंग */
+.sad-display {
+  background-color: #1a4da7; /* नीला रंग */
+}
+
+/* --- प्रश्न/बटन स्टाइल्स --- */
+.question-section {
+  margin-bottom: 25px;
+}
+
+.question-section h2 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+/* सामान्य बटन स्टाइल */
+.happy-button, .sad-button {
   color: white;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
 }
 
-.App-link {
-  color: #61dafb;
+/* खुश बटन के लिए नारंगी/भूरा रंग (जैसा इमेज में है) */
+.happy-button {
+  background-color: #a73c2a;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* दुखी बटन के लिए नीला रंग (जैसा इमेज में है) */
+.sad-button {
+  background-color: #1a4da7;
 }
